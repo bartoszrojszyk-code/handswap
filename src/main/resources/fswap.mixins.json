@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.fswap.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SignScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
